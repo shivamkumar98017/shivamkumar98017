@@ -111,19 +111,18 @@ I'm currently deepening these areas with clear goals:
 
 <div align="center">
 
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shivamkumar98017&theme=tokyonight" alt="GitHub contribution overview" />
-      </td>
-      <td align="center" width="50%">
-        <img width="100%" src="https://streak-stats.demolab.com?user=shivamkumar98017&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-      </td>
-    </tr>
-  </table>
+  <!-- Live GitHub stats: refreshes through the stats service cache -->
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shivamkumar98017&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="GitHub stats and commit activity" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=shivamkumar98017&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-  <br>
+  <br><br>
 
+  <!-- GitHub contribution calendar -->
+  <img width="100%" src="https://ghchart.rshah.org/00c7b7/shivamkumar98017" alt="GitHub contribution calendar" />
+
+  <br><br>
+
+  <!-- Recent activity graph -->
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shivamkumar98017&bg_color=0d1117&color=58a6ff&line=00c7b7&point=ffffff&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Activity" alt="GitHub contribution activity graph" />
 
   <br><br>
@@ -142,9 +141,9 @@ I'm currently deepening these areas with clear goals:
         <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shivamkumar98017&theme=tokyonight&utcOffset=5.5" alt="Productive coding time in IST" />
       </td>
       <td align="center">
-        <img src="https://img.shields.io/github/followers/shivamkumar98017?label=GitHub%20Followers&style=for-the-badge&logo=github&color=2f80ed" alt="GitHub followers" />
-        <br><br>
         <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fshivamkumar98017&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&logo=github&color=00c7b7" alt="Live public repository count" />
+        <br><br>
+        <img src="https://img.shields.io/github/followers/shivamkumar98017?label=GitHub%20Followers&style=for-the-badge&logo=github&color=2f80ed" alt="GitHub followers" />
       </td>
     </tr>
   </table>
