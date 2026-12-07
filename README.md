@@ -114,7 +114,7 @@ I'm currently deepening these areas with clear goals:
   <table>
     <tr>
       <td align="center" width="50%">
-        <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shivamkumar98017&theme=tokyonight" alt="GitHub contribution overview" />
+        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=shivamkumar98017&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats including commits, stars, pull requests and issues" />
       </td>
       <td align="center" width="50%">
         <img width="100%" src="https://streak-stats.demolab.com?user=shivamkumar98017&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
@@ -123,6 +123,11 @@ I'm currently deepening these areas with clear goals:
   </table>
 
   <br>
+
+  <h3>Contribution Heatmap</h3>
+  <img width="100%" src="https://ghchart.rshah.org/00c7b7/shivamkumar98017" alt="GitHub contribution calendar heatmap" />
+
+  <br><br>
 
   <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shivamkumar98017&bg_color=0d1117&color=58a6ff&line=00c7b7&point=ffffff&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Activity" alt="GitHub contribution activity graph" />
 
