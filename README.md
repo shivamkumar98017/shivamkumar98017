@@ -178,3 +178,16 @@ I'm always open to learning opportunities, mentorship, and academic guidance.
 ⭐ Feel free to explore the repositories and share feedback.
 
 </div>
+
+
+### 🧭 More Projects
+
+| Repository | Focus |
+|:--|:--|
+| [Feature-Engineering](https://github.com/shivamkumar98017/Feature-Engineering) | Feature creation, descriptive statistics, and data preparation with Pandas and NumPy |
+| [data-viz-lab](https://github.com/shivamkumar98017/data-viz-lab) | Customer-data cleaning and introductory analytical visualisation concepts |
+| [SQL](https://github.com/shivamkumar98017/SQL) | Relational querying, joins, aggregation, and window functions |
+
+### 🤝 Collaboration
+
+I'm interested in constructive feedback, learning-focused collaboration, and beginner-friendly discussions around Python, AI/ML, data analysis, and defensive cybersecurity. Please open an issue in the relevant repository for project-specific suggestions.
